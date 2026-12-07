@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "5.7",
+  "versionCode": 27,
+  "versionName": "5.8",
   "apkUrl": "https://github.com/fu-yuan415/my-hub/releases/download/latest/app-release.apk",
-  "changelog": "修复应用内更新：补全 GitHub 下载域名（release-assets），改用 FileProvider 授权安装器读取，修复下载后点安装无反应的问题",
-  "publishedAt": "2026-11-20"
+  "changelog": "版本 5.8 更新",
+  "publishedAt": "2026-12-07"
 }
